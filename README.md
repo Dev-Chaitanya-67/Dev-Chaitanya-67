@@ -135,12 +135,13 @@
 
 | 🏅 | Hackathon | Status |
 |:--:|:----------|:------:|
+| 🏅 | **TECHATHON 2K25** | `🏆 Champion` |
+| 🏅 | **I2I Innovation** | `🏆 Champion` |
+| 🏅 | **Brainwaves 2K23** | `🏆 Champion` |
 | 🏅 | **Smart India Hackathon (SIH)** | `Participated` |
 | 🏅 | **SPIT Hackathon** | `Participated` |
-| 🏅 | **I2I Innovation** | `Participated` |
-| 🏅 | **TECHATHON 2K25** | `Participated` |
 | 🏅 | **INSPIRON Hackathon** | `Participated` |
-| 🏅 | **TechFiesta** | `🏆 Champion` |
+| 🏅 | **TechFiesta** | `Participated` |
 
 </div>
 
@@ -170,8 +171,8 @@
   ║   🏅 INSPIRON Hackathon                                      ║
   ║      └─ Multi-domain hackathon                               ║
   ║                                                               ║
-  ║   🏆 TechFiesta — Champion 🏆                                ║
-  ║      └─ 1st Place Winner                                     ║
+  ║   🏆 TechFiesta                                                ║
+  ║      └─ Multi-domain hackathon                                ║
   ║                                                               ║
   ║   📊 Total: 6 hackathons | Countless coffees ☕              ║
   ║                                                               ║
